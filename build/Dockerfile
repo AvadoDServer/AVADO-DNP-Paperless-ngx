@@ -1,5 +1,5 @@
-# Paperless-ngx 3.5.1, the official image (Debian 13), pinned by digest.
-FROM --platform=linux/amd64 ghcr.io/paperless-ngx/paperless-ngx:3.5.1@sha256:8508853b8a0f8394074260957d0be186c8c64f346973b24a7583de4580f306b9
+# Paperless-ngx 3.6.0, the official image (Debian 13), pinned by digest.
+FROM --platform=linux/amd64 ghcr.io/paperless-ngx/paperless-ngx:3.6.0@sha256:1b19c2776eac9188d3ce2dde9795ef97260c190ba8ad5abf77a3f8a74e2125d0
 
 # nginx for the HTTPS front, Redis for Paperless's task queue.
 RUN apt-get update \
