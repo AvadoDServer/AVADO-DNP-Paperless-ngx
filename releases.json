@@ -40,5 +40,12 @@
     "uploadedTo": {
       "https://ipfs-upload.ava.do:443": "Thu, 17 Dec 2026 13:42:10 GMT"
     }
+  },
+  "0.1.6": {
+    "hash": "/ipfs/QmNaXYvevhNDCqKsnNYKHVGFz6CPo7pAATff5omVP3ugU4",
+    "type": "manifest",
+    "uploadedTo": {
+      "https://ipfs-upload.ava.do:443": "Tue, 22 Dec 2026 14:33:52 GMT"
+    }
   }
 }
